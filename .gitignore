@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+.venv/
+
+# OS files
+.DS_Store
+__MACOSX/
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
